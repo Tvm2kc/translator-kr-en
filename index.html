@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Chính sách quyền riêng tư - Dịch Trang Web</title>
+<style>
+  :root {
+    --primary: #1a56db;
+    --text: #1a1a1a;
+    --muted: #666;
+    --border: #e2e4e8;
+    --bg-soft: #f7f8fa;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    color: var(--text);
+    background: #fff;
+    line-height: 1.65;
+  }
+  .wrap {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+  header.page-header {
+    margin-bottom: 32px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border);
+  }
+  header.page-header h1 {
+    margin: 0 0 8px;
+    font-size: 26px;
+  }
+  header.page-header .meta {
+    color: var(--muted);
+    font-size: 13.5px;
+  }
+  h2 {
+    font-size: 18px;
+    margin-top: 36px;
+    margin-bottom: 10px;
+    color: var(--primary);
+  }
+  p, li { font-size: 15px; color: #333; }
+  ul { padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  .box {
+    background: var(--bg-soft);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 16px 20px;
+    margin: 16px 0;
+  }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 14px 0 6px;
+    font-size: 14px;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 12px;
+    border: 1px solid var(--border);
+    vertical-align: top;
+  }
+  th {
+    background: var(--bg-soft);
+    font-weight: 600;
+  }
+  .highlight {
+    background: #fff8e1;
+    border: 1px solid #f0dca0;
+    border-radius: 8px;
+    padding: 14px 18px;
+    margin: 16px 0;
+    font-size: 14.5px;
+  }
+  footer {
+    margin-top: 48px;
+    padding-top: 20px;
+    border-top: 1px solid var(--border);
+    color: var(--muted);
+    font-size: 13px;
+  }
+  code {
+    background: var(--bg-soft);
+    padding: 1px 6px;
+    border-radius: 4px;
+    font-size: 13px;
+  }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="page-header">
+      <h1>Chính sách quyền riêng tư</h1>
+      <div class="meta">
+        Tiện ích: <strong>Dịch Trang Web - Anh/Hàn sang Việt</strong> ·
+        Cập nhật lần cuối: <span id="updateDate">29/08/2026</span>
+      </div>
+    </header>
+
+    <p>
+      Chính sách này giải thích tiện ích mở rộng "Dịch Trang Web" (sau đây gọi là "tiện ích") thu thập,
+      sử dụng và xử lý dữ liệu như thế nào khi bạn cài đặt và sử dụng trên trình duyệt Chrome/Edge.
+    </p>
+
+    <div class="highlight">
+      Tóm tắt: Tiện ích <strong>không thu thập, không lưu trữ và không bán</strong> bất kỳ dữ liệu cá nhân nào
+      của người dùng. Nội dung trang web chỉ được xử lý tạm thời trong bộ nhớ trình duyệt để phục vụ việc dịch,
+      và bị xóa ngay khi đóng cửa sổ dịch hoặc đóng trình duyệt.
+    </div>
+
+    <h2>1. Dữ liệu tiện ích xử lý</h2>
+    <p>Khi bạn chủ động bấm vào icon tiện ích trên một tab đang mở, tiện ích sẽ:</p>
+    <ul>
+      <li>Đọc <strong>nội dung văn bản hiển thị</strong> trên trang đó (đoạn văn, tiêu đề, nút bấm, nhãn...) để trích xuất phần cần dịch.</li>
+      <li>Đọc <strong>URL và tiêu đề</strong> của tab đang mở, chỉ để hiển thị thông tin "đang dịch trang nào" trong cửa sổ kết quả.</li>
+      <li>Gửi các đoạn văn bản đã trích xuất đến dịch vụ dịch thuật của Google (<code>translate.googleapis.com</code>) để nhận lại bản dịch.</li>
+    </ul>
+    <p>
+      Tiện ích <strong>không</strong> đọc nội dung các form nhập liệu chứa mật khẩu, thông tin thẻ ngân hàng,
+      không theo dõi lịch sử duyệt web, không thu thập cookie, không ghi lại hành vi người dùng.
+    </p>
+
+    <h2>2. Lưu trữ dữ liệu</h2>
+    <p>
+      Tiện ích sử dụng <code>chrome.storage.session</code> để lưu tạm thời ID tab, URL và tiêu đề trang trong
+      phiên làm việc hiện tại — mục đích duy nhất là truyền dữ liệu nội bộ giữa các thành phần của tiện ích.
+      Dữ liệu này:
+    </p>
+    <ul>
+      <li>Chỉ tồn tại trên máy của bạn (không đồng bộ lên máy chủ nào).</li>
+      <li>Tự động bị xóa khi bạn đóng trình duyệt.</li>
+      <li>Không bao giờ được gửi ra ngoài, ngoại trừ phần văn bản cần dịch được gửi tới Google Translate như mô tả ở mục 3.</li>
+    </ul>
+
+    <h2>3. Chia sẻ dữ liệu với bên thứ ba</h2>
+    <p>
+      Để thực hiện việc dịch, tiện ích gọi trực tiếp API công khai của Google Translate
+      (<code>https://translate.googleapis.com</code>). Dữ liệu duy nhất được gửi đi là
+      <strong>đoạn văn bản cần dịch</strong> mà bạn đang xem trên trang web. Việc này không đi qua bất kỳ máy chủ
+      trung gian nào của nhà phát triển tiện ích.
+    </p>
+    <table>
+      <thead>
+        <tr><th>Dịch vụ</th><th>Dữ liệu gửi đi</th><th>Mục đích</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Google Translate (translate.googleapis.com)</td>
+          <td>Đoạn văn bản trích xuất từ trang đang xem</td>
+          <td>Dịch văn bản sang ngôn ngữ đích do bạn chọn</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>
+      Việc sử dụng dịch vụ này còn tuân theo
+      <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Chính sách quyền riêng tư của Google</a>.
+    </p>
+
+    <h2>4. Quyền hạn (permissions) tiện ích yêu cầu và lý do</h2>
+    <table>
+      <thead>
+        <tr><th>Quyền</th><th>Lý do sử dụng</th></tr>
+      </thead>
+      <tbody>
+        <tr><td><code>activeTab</code></td><td>Xác định tab hiện tại khi người dùng bấm icon tiện ích.</td></tr>
+        <tr><td><code>scripting</code></td><td>Chèn hàm đọc nội dung văn bản hiển thị trên trang để trích xuất phần cần dịch.</td></tr>
+        <tr><td><code>tabs</code></td><td>Lấy tiêu đề/URL tab nguồn và windowId để hiển thị thông tin và đặt vị trí cửa sổ dịch.</td></tr>
+        <tr><td><code>storage</code></td><td>Lưu tạm thông tin tab nguồn trong phiên làm việc (session) để truyền dữ liệu nội bộ.</td></tr>
+        <tr><td><code>system.display</code></td><td>Lấy kích thước màn hình để đặt cửa sổ kết quả dịch trong vùng nhìn thấy, tránh mở lệch màn hình.</td></tr>
+        <tr><td>Host permission: <code>translate.googleapis.com</code></td><td>Gọi API dịch văn bản.</td></tr>
+      </tbody>
+    </table>
+
+    <h2>5. Trẻ em</h2>
+    <p>
+      Tiện ích không hướng đến và không cố ý thu thập dữ liệu từ trẻ em dưới 13 tuổi.
+    </p>
+
+    <h2>6. Thay đổi chính sách</h2>
+    <p>
+      Chính sách này có thể được cập nhật khi tiện ích bổ sung tính năng mới. Mọi thay đổi quan trọng sẽ được
+      phản ánh trên chính trang này kèm ngày cập nhật ở đầu trang.
+    </p>
+
+    <h2>7. Liên hệ</h2>
+    <p>
+      Nếu bạn có câu hỏi về chính sách quyền riêng tư này, vui lòng liên hệ:
+      <br>Email: <strong>[điền email liên hệ của bạn]</strong>
+    </p>
+
+    <footer>
+      © 2026 Dịch Trang Web. Trang này được lưu tĩnh (static) và có thể host miễn phí qua GitHub Pages,
+      Cloudflare Pages, Vercel... để lấy URL công khai điền vào mục "Privacy Policy" trên Chrome Web Store.
+    </footer>
+  </div>
+</body>
+</html>
